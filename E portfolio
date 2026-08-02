@@ -1,0 +1,296 @@
+import Hero from "../components/Hero";
+import About from "../components/About";
+import Skills from "../components/Skills";
+import Education from "../components/Education";
+import Projects from "../components/Projects";
+import Contact from "../components/Contact";
+import Footer from "../components/Footer";
+
+export default function Home() {
+  return (
+    <>
+      <Hero />
+      <About />
+      <Skills />
+      <Education />
+      <Projects />
+      <Contact />
+      <Footer />
+    </>
+  );
+}export default function Hero() {
+  return (
+    <section className="min-h-screen flex items-center justify-center bg-gray-100">
+      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center px-6">
+
+        <div>
+          <h1 className="text-5xl font-bold">
+            Mossammot Liyana Akter
+          </h1>
+
+          <p className="text-xl text-gray-600 mt-3">
+            Computer Science & Engineering Student
+          </p>
+
+          <p className="mt-5 text-gray-700">
+            Aspiring AI Engineer passionate about Artificial Intelligence,
+            Machine Learning, Software Development and Problem Solving.
+          </p>
+
+          <div className="mt-8 flex gap-4">
+            <a
+              href="/resume.pdf"
+              className="bg-black text-white px-6 py-3 rounded-lg"
+            >
+              Download Resume
+            </a>
+
+            <a
+              href="#contact"
+              className="border px-6 py-3 rounded-lg"
+            >
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div className="flex justify-center">
+          <img
+            src="/profile.jpg"
+            className="rounded-3xl shadow-2xl w-96"
+            alt="Profile"
+          />
+        </div>
+
+      </div>
+    </section>
+  );
+}export default function About() {
+  return (
+    <section className="max-w-5xl mx-auto py-20 px-6">
+
+      <h2 className="text-4xl font-bold mb-8">
+        About Me
+      </h2>
+
+      <p className="text-lg leading-8">
+        I am currently pursuing my Bachelor of Science in Computer Science &
+        Engineering at the American International University-Bangladesh
+        (AIUB). My goal is to become an AI Engineer and contribute to
+        innovative technologies that solve real-world problems.
+      </p>
+
+    </section>
+  );
+}const skills = [
+"Python",
+"C++",
+"Java",
+"HTML",
+"CSS",
+"JavaScript",
+"React",
+"Next.js",
+"Machine Learning",
+"Artificial Intelligence",
+"Git",
+"MySQL"
+];
+
+export default function Skills(){
+
+return(
+
+<section className="bg-gray-100 py-20">
+
+<div className="max-w-6xl mx-auto">
+
+<h2 className="text-4xl font-bold mb-10">
+Skills
+</h2>
+
+<div className="grid md:grid-cols-4 gap-5">
+
+{skills.map(skill=>(
+
+<div
+key={skill}
+className="bg-white p-5 rounded-xl shadow text-center"
+>
+{skill}
+</div>
+
+))}
+
+</div>
+
+</div>
+
+</section>
+
+)
+
+}export default function Education(){
+
+return(
+
+<section className="max-w-5xl mx-auto py-20">
+
+<h2 className="text-4xl font-bold mb-10">
+
+Education
+
+</h2>
+
+<div className="border-l-4 border-black pl-8">
+
+<h3 className="text-2xl font-semibold">
+
+American International University-Bangladesh
+
+</h3>
+
+<p>
+
+BSc in Computer Science & Engineering
+
+</p>
+
+<p>
+
+Expected Graduation: 2027
+
+</p>
+
+<br/>
+
+<h3>
+
+Higher Secondary Certificate (HSC)
+
+</h3>
+
+<p>Completed 2022</p>
+
+<br/>
+
+<h3>
+
+Secondary School Certificate (SSC)
+
+</h3>
+
+<p>Completed 2020</p>
+
+</div>
+
+</section>
+
+)
+
+}const projects=[
+
+{
+title:"AI Chatbot",
+description:"A chatbot using Python and NLP."
+},
+
+{
+title:"Student Management System",
+description:"C++ project for managing student information."
+},
+
+{
+title:"Portfolio Website",
+description:"Responsive portfolio using Next.js and Tailwind."
+}
+
+]
+
+export default function Projects(){
+
+return(
+
+<section className="bg-gray-100 py-20">
+
+<div className="max-w-6xl mx-auto">
+
+<h2 className="text-4xl font-bold mb-10">
+
+Projects
+
+</h2>
+
+<div className="grid md:grid-cols-3 gap-8">
+
+{projects.map((project,index)=>(
+
+<div key={index} className="bg-white p-6 rounded-xl shadow">
+
+<h3 className="text-2xl font-semibold">
+
+{project.title}
+
+</h3>
+
+<p className="mt-3">
+
+{project.description}
+
+</p>
+
+</div>
+
+))}
+
+</div>
+
+</div>
+
+</section>
+
+)
+
+}export default function Contact(){
+
+return(
+
+<section id="contact" className="max-w-5xl mx-auto py-20">
+
+<h2 className="text-4xl font-bold mb-8">
+
+Contact
+
+</h2>
+
+<p>Email: liyana@gmail.com</p>
+
+<p>Phone: 018677113</p>
+
+<p>LinkedIn: Add your LinkedIn URL</p>
+
+<p>GitHub: Add your GitHub URL</p>
+
+</section>
+
+)
+
+}export default function Footer(){
+
+return(
+
+<footer className="bg-black text-white text-center py-6">
+
+© 2026 Mossammot Liyana Akter
+
+</footer>
+
+)
+
+}@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html{
+scroll-behavior:smooth;
+}
